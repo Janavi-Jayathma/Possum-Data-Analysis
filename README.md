@@ -13,8 +13,8 @@ This project analyses the Possum dataset using statistical modelling techniques 
 - Classification Accuracy
 
 ## Files
-- `possum_analysis.R` – R source code
-- `Final_Report.pdf` – Final project report
+- `code.R` – R source code
+- `Report.pdf` – Final project report
 
 ## Software
 R and RStudio
